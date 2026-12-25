@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0.84" y1="0" y2="1">
+      <stop stop-color="#161423"/><stop offset=".47" stop-color="#221b2c"/><stop offset="1" stop-color="#090a15"/>
+    </linearGradient>
+    <radialGradient id="mist" cx=".5" cy=".35" r=".72">
+      <stop stop-color="#916786" stop-opacity=".38"/><stop offset=".5" stop-color="#4f3c64" stop-opacity=".21"/><stop offset="1" stop-color="#171323" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon">
+      <stop stop-color="#845975"/><stop offset=".62" stop-color="#b58483"/><stop offset=".95" stop-color="#e0b083"/><stop offset="1" stop-color="#f8d3a2"/>
+    </radialGradient>
+    <linearGradient id="cat" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#282033"/><stop offset=".6" stop-color="#14131f"/><stop offset="1" stop-color="#090b14"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" x2=".95" y1="0" y2="1">
+      <stop stop-color="#bd929c"/><stop offset=".5" stop-color="#574368"/><stop offset="1" stop-color="#202039"/>
+    </linearGradient>
+    <linearGradient id="obelisk" x1="0" x2="1" y1="0.2" y2="1">
+      <stop stop-color="#32283a"/><stop offset="1" stop-color="#0e101c"/>
+    </linearGradient>
+    <radialGradient id="altar">
+      <stop stop-color="#b478bb" stop-opacity=".84"/><stop offset=".33" stop-color="#935cae" stop-opacity=".45"/><stop offset="1" stop-color="#382044" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <pattern id="stars" width="171" height="104" patternUnits="userSpaceOnUse"><circle cx="15" cy="29" r=".7" fill="#f3d9b3" opacity=".8"/><circle cx="97" cy="75" r="1" fill="#e1ad98" opacity=".6"/><path d="m150 14 2 4-2 4-2-4z" fill="#a5a0be" opacity=".8"/></pattern>
+  </defs>
+  <rect width="1000" height="850" fill="url(#sky)"/>
+  <rect width="1000" height="590" fill="url(#mist)"/>
+  <rect width="1000" height="475" fill="url(#stars)" opacity=".56"/>
+  <!-- Eclipse: a hand-engraved summoning sigil. -->
+  <g transform="translate(604 278)">
+    <circle r="246" stroke="#b48583" opacity=".16" stroke-width="1.7"/>
+    <circle r="229" stroke="#e6b492" opacity=".36" stroke-dasharray="2 7"/>
+    <circle r="218" stroke="#d8ab8e" opacity=".28"/>
+    <path d="M0-253 219 126H-219ZM0 253-219-126H219Z" stroke="#b5899c" opacity=".3"/>
+    <circle r="185" fill="url(#moon)" opacity=".87"/>
+    <circle r="179" fill="#2c243a" opacity=".56" transform="translate(-19 20)"/>
+    <path d="M62-174A185 185 0 0 1 99 155 175 175 0 0 0 62-174Z" fill="#ffd7a5" opacity=".6"/>
+    <g opacity=".8" stroke="#e1ad8e" stroke-width="1.4">
+      <path d="M0-246v18m0 474v-18M246 0h-18m-474 0h18m-54-174 13 13m348 348-13-13m0-348-13 13m-348 348 13-13"/>
+      <path d="m0-263 4 10-4 10-4-10Z" fill="#dab099"/>
+      <path d="m0 243 4 10-4 10-4-10Z" fill="#dab099"/>
+    </g>
+    <g fill="#e8bd92" opacity=".45">
+      <circle cx="136" cy="-111" r="2"/><circle cx="149" cy="-80" r="1.5"/><circle cx="-139" cy="-92" r="1.8"/><circle cx="-91" cy="-146" r="2.1"/><circle cx="-167" cy="35" r="1.8"/>
+    </g>
+  </g>
+  <!-- Distant pine forest and impossible arches. -->
+  <path d="M0 513 73 454l39-124 22 109 52-55 51 84 51-166 17 130 62-22 43 63 77-46 45 68 90-26 80-56 70-12 55-98 17 125 71-45 38 53 47-155 19 124v442H0Z" fill="#171525" opacity=".77"/>
+  <path d="M0 519 51 501 62 378l16 92 43-34 25 74 53-37 60 41 45-52 28 54 138 35 133-21 99-26 64 23 43-41 47 28 63-35 22 37 59-57v351H0Z" fill="#10111e"/>
+  <path d="M0 559 110 526 192 554 280 537 374 563 470 532 588 545 698 519 800 548 928 527 1000 561V850H0Z" fill="#0c0d19"/>
+  <!-- The summoned cat, monumental and still. -->
+  <g>
+    <path d="M359 538Q364 458 384 399 363 329 397 236l-8-143q67 17 147 133 63-18 126-8 76-102 143-112l-8 158q20 43 14 84-4 32-27 66 40 77 57 136l-46 97-361 1Z" fill="url(#cat)" stroke="url(#rim)" stroke-width="2.1"/>
+    <path d="m410 150 14 106 64-25Z" fill="#573e56" opacity=".68"/>
+    <path d="m789 158-15 104-61-32Z" fill="#573e56" opacity=".6"/>
+    <path d="M401 294q54-28 109-5l44 61-61-9-67 13-27-19M803 304q-50-27-103-8l-50 47 63 2 64 17 25-16" fill="#302437" opacity=".75"/>
+    <path d="M437 321q54-41 113 12-56 33-113-12Zm221 12q58-53 117-12-47 46-117 12Z" fill="#eebb8b" opacity=".91" filter="url(#glow)"/>
+    <path d="M488 309q-7 32 4 39 15-15 8-38Zm227 0q-10 24-1 39 14-13 10-36Z" fill="#291925"/>
+    <path d="M586 374l18-7 16 7-16 13Z" fill="#ba827e"/>
+    <path d="M604 387v17m-36-7q20 21 36 7 19 15 37-6" stroke="#8f697d" stroke-width="2" stroke-linecap="round"/>
+    <path d="M464 373l-74-8m81 20-99 4m99 5-84 19m352-40 73-9m-80 20 100 5m-100 5 77 20" stroke="#9e7387" opacity=".52" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M461 429q14 55 60 90m-62-79q-4 61 39 111m245-120q-12 55-61 91m65-81q8 60-33 113" stroke="#594363" opacity=".72" stroke-width="2"/>
+    <path d="m604 253 13 22-13 23-13-23ZM604 263l-7 12 7 13 7-13Z" fill="#dfb68a" fill-rule="evenodd" opacity=".9"/>
+    <path d="m604 237 0 10m0 56v9m-16-37h-11m42 0h10" stroke="#d0a788" opacity=".8"/>
+    <path d="M434 542q23-19 71-11 38 8 56 48m167-41q-31-23-73-9-38 12-53 52" stroke="#7b576f" opacity=".34" stroke-width="2"/>
+  </g>
+  <!-- Forest floor: angular stones and ancient stelae. -->
+  <ellipse cx="588" cy="621" rx="415" ry="80" fill="#171322"/>
+  <ellipse cx="558" cy="666" rx="411" ry="97" fill="url(#altar)" opacity=".65"/>
+  <g fill="url(#obelisk)" stroke="#4e3b51" stroke-width="1.3">
+    <path d="m161 549-3-137 23-47 24 38 5 143-24 13Z"/>
+    <path d="m263 534-5-111 18-31 16 24 8 117Z"/>
+    <path d="m869 549-2-115 24-47 20 44 6 127Z"/>
+    <path d="m927 603 2-137 19-25 16 34 8 122Z"/>
+    <path d="m42 641 5-145 24-33 21 40 4 124Z"/>
+  </g>
+  <g stroke="#c3a08c" opacity=".55" stroke-width="1.7">
+    <path d="m181 421 10 19-10 19-10-19 10-19Zm0 7v24m95-14 3 27m-9-12 15 3m605-11v30m-10-18 20 4m46 43 13-15-1 30-12-15M66 536l11 9-11 18"/>
+  </g>
+  <g fill="#161522" stroke="#514153">
+    <path d="m130 661 32-32 73 2 17 28-35 21-74-5Z"/>
+    <path d="m811 685 27-43 71 8 36 38-41 18-79-9Z"/>
+    <path d="m300 581 35-20 47 6 22 21-43 19-62-13Z"/>
+    <path d="m714 592 37-23 51 1 36 28-30 20-74-6Z"/>
+  </g>
+  <!-- Concentric offering pit, broken ring, glowing purple etch. -->
+  <g>
+    <ellipse cx="565" cy="688" rx="283" ry="105" fill="#261b35" stroke="#614761" stroke-width="2"/>
+    <ellipse cx="565" cy="682" rx="272" ry="93" fill="#171524" stroke="#80607b" stroke-width="1.5"/>
+    <ellipse cx="565" cy="679" rx="227" ry="73" fill="#24172f" stroke="#724e78" stroke-width="2"/>
+    <ellipse cx="565" cy="678" rx="174" ry="49" fill="#0f0b1c" stroke="#af77c0" stroke-width="2"/>
+    <ellipse cx="565" cy="677" rx="155" ry="36" fill="url(#altar)"/>
+    <g stroke="#d7a0da" stroke-width="2" opacity=".84" filter="url(#glow)">
+      <ellipse cx="565" cy="677" rx="239" ry="80" stroke-dasharray="14 12 4 8"/>
+      <path d="m565 597 169 62-69 69-200 0-69-69Z" opacity=".74"/>
+      <path d="m565 605 6 16-6 6-6-6 6-16Zm-211 70 12-9 13 9-13 9Zm423 0 12-9 13 9-13 9Zm-212 67 6 16-6 6-6-6 6-16Z"/>
+    </g>
+  </g>
+  <!-- Tiny pilgrim escaping the light holding a small familiar, original silhouette. -->
+  <g stroke-linejoin="round">
+    <ellipse cx="343" cy="729" rx="58" ry="15" fill="#0b0c16" opacity=".8"/>
+    <path d="M326 620q-12 21-14 49l-22 62 44 4 13-45 21 46 28-10-30-68-10-38Z" fill="#1b1725" stroke="#735363" stroke-width="2"/>
+    <path d="M315 660q21 13 52-1l-9-28q-26-18-43 29Z" fill="#39263e"/>
+    <path d="m303 636-16 48 32-12 28-49-32-3Zm47-9 10 28 28 13 4-15-23-22Z" fill="#211928" stroke="#755465" stroke-width="1.6"/>
+    <path d="M308 618q-2-23 15-40l20-13 24 30-3 29-20 14Z" fill="#251c30" stroke="#b08482" stroke-width="2"/>
+    <path d="m328 596 18-17 20 16-3 29-18 6Z" fill="#100f1b"/>
+    <path d="M343 608h14" stroke="#efc7a2" stroke-width="1.8" opacity=".7"/>
+    <path d="m288 682-15 29 7 10 18-30" fill="#c1b6bc" stroke="#8c7485" stroke-width="1"/>
+    <path d="M374 642q-9-4-15-17l10-17 11 8 12-6 6 19q13 13 5 28l-23 2-6-17" fill="#0f101c" stroke="#c9a295" stroke-width="1.5"/>
+    <path d="M394 652q18 5 12 16" stroke="#c9a295" stroke-width="1.5"/>
+    <path d="m371 632 3 1m11-1 4-1" stroke="#f1c99a" stroke-width="1.5"/>
+  </g>
+  <!-- Drift and foreground silhouettes. -->
+  <g fill="#d2a6d9" opacity=".7" filter="url(#glow)">
+    <circle cx="466" cy="565" r="2.5"/><circle cx="750" cy="608" r="2"/><circle cx="699" cy="547" r="1.3"/><circle cx="381" cy="503" r="1.7"/><circle cx="508" cy="607" r="1.1"/><circle cx="636" cy="631" r="1.7"/><circle cx="786" cy="566" r="2"/>
+  </g>
+  <path d="M0 775q64-31 142-18l140 41 158-8 113 19 112-40 147 10 190-24v95H0Z" fill="#0a0b13"/>
+  <g stroke="#292337" stroke-width="1.8" stroke-linecap="round">
+    <path d="m64 822-22-87m22 87 28-56m-28 56-3-51m97 46-26-66m26 66 37-48m-37 48-3-42m721 34-30-59m30 59 20-76m-20 76 41-45m45 40-7-68m7 68 29-40"/>
+  </g>
+  <rect width="1000" height="850" filter="url(#grain)" opacity=".035" style="mix-blend-mode:screen"/>
+</svg>

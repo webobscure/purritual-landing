@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101a">
+  <meta name="description" content="PURRITUAL is a dark, handcrafted action roguelite about cats, dangerous offerings and the mysterious Great One. A Godot game in active development.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PURRITUAL — A ritual of nine lives">
+  <meta property="og:description" content="Catch. Carry. Offer. Survive what you awaken. An in-development action roguelite.">
+  <title>PURRITUAL — A ritual of nine lives</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-layout">
+      <a class="brand" href="#top" aria-label="PURRITUAL">
+        <img src="./assets/mark.svg" width="40" height="40" alt="">
+        <span>PURRITUAL</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#ritual" data-i18n="navRitual">The ritual</a>
+        <a href="#combat" data-i18n="navCombat">Combat</a>
+        <a href="#builds" data-i18n="navBuilds">Builds</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow status"><span class="status-light"></span><span data-i18n="status">IN ACTIVE DEVELOPMENT</span></div>
+          <p class="eyebrow overtitle" data-i18n="genre">AN ACTION ROGUELITE</p>
+          <h1 id="hero-title">PURRITUAL<span class="hero-period">.</span></h1>
+          <h2 class="hero-tagline" data-i18n="tagline">A ritual of nine lives.</h2>
+          <p class="hero-description" data-i18n="heroDescription">Under an unquiet moon, the clearing waits. Catch the wandering cats, carry them to the ancient pit and defend your offerings. Every rite brings something closer to awakening.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ritual"><span data-i18n="discover">Discover the ritual</span><span aria-hidden="true" class="button-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l10 10M13 6v7H6"/></svg></span></a>
+            <a class="button button-secondary" href="#builds"><span data-i18n="testBuilds">Developer builds</span><span aria-hidden="true" class="button-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M6 3h7v7"/></svg></span></a>
+          </div>
+          <div class="hero-meta" data-i18n="platformsLine">GODOT ENGINE · MACOS · WINDOWS · LINUX</div>
+        </div>
+        <figure class="key-art">
+          <div class="art-frame">
+            <img class="key-art-image" src="./assets/ritual-clearing.svg" width="1000" height="850" alt="Original illustration of a pilgrim carrying a cat to a glowing ritual circle beneath a colossal feline spirit and a moonlit eclipse.">
+            <div class="art-corner top-left" aria-hidden="true"></div>
+            <div class="art-corner top-right" aria-hidden="true"></div>
+            <div class="art-corner bottom-left" aria-hidden="true"></div>
+            <div class="art-corner bottom-right" aria-hidden="true"></div>
+            <span class="art-label" data-i18n="artLabel">CHAPTER I / THE CLEARING</span>
+          </div>
+          <figcaption><span data-i18n="artCredit">Original concept illustration · not in-game footage</span><span aria-hidden="true">✧</span></figcaption>
+        </figure>
+      </div>
+      <div class="shell hero-bottom" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+    </section>
+
+    <section class="section shell" id="ritual" aria-labelledby="ritual-title">
+      <header class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="section-number">01</span> <span data-i18n="ritualLabel">THE RITUAL</span></p>
+          <h2 id="ritual-title" data-i18n="ritualTitle">Catch. Carry. Offer.</h2>
+        </div>
+        <p data-i18n="ritualIntro">You have one objective: complete the rite. Fighting alone won't fill the ritual meter. Keep the cats safe on your way to the pit.</p>
+      </header>
+      <div class="ritual-grid">
+        <article class="ritual-card">
+          <svg class="card-icon" aria-hidden="true" viewBox="0 0 96 96">
+            <circle cx="48" cy="48" r="37" fill="none" stroke="currentColor" opacity=".27" stroke-dasharray="2 5"/>
+            <path d="M22 56V29l18 11a37 37 0 0 1 16 0l18-11v27q0 17-26 17T22 56Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M29 51q9-8 15 0-7 6-15 0Zm23 0q6-8 15 0-8 6-15 0Z" fill="currentColor"/>
+            <path d="m45 61 3 3 3-3M48 64v3M16 19h11m-6-5v11m43-7h14m-7-7v14" fill="none" stroke="currentColor"/>
+          </svg>
+          <div class="card-title"><span>01</span><h3 data-i18n="catchTitle">Find a familiar</h3></div>
+          <p data-i18n="catchText">Get close to a wandering cat and press E to catch it. Look for an opening before the shadows close in.</p>
+        </article>
+        <article class="ritual-card">
+          <svg class="card-icon violet" aria-hidden="true" viewBox="0 0 96 96">
+            <circle cx="48" cy="48" r="37" fill="none" stroke="currentColor" opacity=".27" stroke-dasharray="2 5"/>
+            <path d="m34 36 14-17 14 17 10 38H24ZM31 74l17-18 17 18M48 19v16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="m40 47-3-7 7 3 7-1 6-5 1 13q0 8-11 8t-10-10Z" fill="#30233a" stroke="currentColor" stroke-width="1.3"/>
+            <path d="m43 50 2 0m7-1 2-1M16 48H9m78 0h-7" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <div class="card-title"><span>02</span><h3 data-i18n="carryTitle">Guard your offering</h3></div>
+          <p data-i18n="carryText">Carrying a cat slows you down. Evade the creatures that hunt your passenger and watch for their attack tells.</p>
+        </article>
+        <article class="ritual-card">
+          <svg class="card-icon amber" aria-hidden="true" viewBox="0 0 96 96">
+            <circle cx="48" cy="48" r="37" fill="none" stroke="currentColor" opacity=".27" stroke-dasharray="2 5"/>
+            <ellipse cx="48" cy="67" rx="34" ry="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="48" cy="67" rx="23" ry="7" fill="none" stroke="currentColor" opacity=".7"/>
+            <path d="M48 60q-20-20 1-44-5 17 4 25 6-9 5-15 13 22-10 34Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="m48 48-5 9 5 7 5-7Z" fill="currentColor"/>
+            <path d="M20 31l4 4-4 4-4-4Zm56 5 3 3-3 3-3-3Z" fill="currentColor" opacity=".8"/>
+          </svg>
+          <div class="card-title"><span>03</span><h3 data-i18n="offerTitle">Awaken the Great One</h3></div>
+          <p data-i18n="offerText">Face the central pit and press E again to deliver your offering. Fill the ritual meter, then survive the boss you've summoned.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="combat" class="combat-section" aria-labelledby="combat-title">
+      <div class="shell combat-grid">
+        <div class="combat-intro">
+          <p class="eyebrow"><span class="section-number">02</span> <span data-i18n="combatLabel">BLADE &amp; RITE</span></p>
+          <h2 id="combat-title" data-i18n="combatTitle">Every run is a different spell.</h2>
+          <p data-i18n="combatText">Become the fastest pilgrim in the clearing or a relentless fighter. Collect XP and choose random upgrade cards. Mix speed, damage and survival into your own build.</p>
+          <ul class="combat-features">
+            <li><span class="feature-mark dagger" aria-hidden="true">✧</span><div><h3 data-i18n="daggerTitle">Dagger</h3><p data-i18n="daggerText">Automatic strikes in reach, and precise attacks toward your cursor.</p></div></li>
+            <li><span class="feature-mark magic" aria-hidden="true">✷</span><div><h3 data-i18n="magicTitle">Ritual magic</h3><p data-i18n="magicText">A separate aimed cast, with its own cooldown.</p></div></li>
+            <li><span class="feature-mark health" aria-hidden="true">✣</span><div><h3 data-i18n="healthTitle">No passive healing</h3><p data-i18n="healthText">Health doesn't refill on its own. Some offerings and upgrades can restore it.</p></div></li>
+          </ul>
+        </div>
+        <aside class="grimoire" aria-labelledby="controls-title">
+          <div class="grimoire-top"><span data-i18n="grimoireLabel">THE PILGRIM'S GRIMOIRE</span><span aria-hidden="true">✦</span></div>
+          <h3 id="controls-title" data-i18n="controlsTitle">Learn the rites</h3>
+          <div class="engraving" aria-hidden="true">
+            <svg viewBox="0 0 400 148" fill="none">
+              <g transform="translate(200 74)" stroke="#b48b72">
+                <circle r="63" opacity=".45"/><circle r="54" opacity=".45" stroke-dasharray="1 5"/>
+                <path d="M0-66 57 33H-57Z M0 66-57-33H57Z" opacity=".42"/>
+                <path d="m-4-29 8 0 4 54-8 20-8-20Z" fill="#c19b83" stroke="#ded0ad"/>
+                <path d="M-19-17h38M0-29v-14m-8 0h16" stroke="#d4b69c" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cy="-44" r="4" fill="#c19b83"/>
+              </g>
+              <path d="M65 74h65m140 0h65M82 69l7 5-7 5m236-10-7 5 7 5" stroke="#b48b72" opacity=".55"/>
+              <path d="m42 74 9-16 9 16-9 16Zm298 0 9-16 9 16-9 16Z" stroke="#b48b72" opacity=".55"/>
+            </svg>
+          </div>
+          <dl class="controls">
+            <div><dt data-i18n="move">Move</dt><dd><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dd></div>
+            <div><dt data-i18n="dash">Dash</dt><dd><kbd>SHIFT</kbd></dd></div>
+            <div><dt data-i18n="interact">Catch / offer</dt><dd><kbd>E</kbd></dd></div>
+            <div><dt data-i18n="attack">Dagger</dt><dd><kbd data-i18n="lmb">LMB</kbd><span aria-hidden="true">/</span><kbd>SPACE</kbd></dd></div>
+            <div><dt data-i18n="magic">Ritual cast</dt><dd><kbd data-i18n="rmb">RMB</kbd><span aria-hidden="true">/</span><kbd>C</kbd></dd></div>
+          </dl>
+          <p class="controls-note" data-i18n="controlsNote">Mouse buttons aim toward the cursor. Space and C attack forward. Pause with Esc to replay the first-run guide.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="builds" class="section shell build-section" aria-labelledby="builds-title">
+      <header class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="section-number">03</span> <span data-i18n="buildLabel">THE WORKSHOP</span></p>
+          <h2 id="builds-title" data-i18n="buildsTitle">The ritual is taking shape.</h2>
+        </div>
+        <p data-i18n="buildsIntro">PURRITUAL is an independent 3D Godot project in active development. The game is evolving; the current builds are for testing, not a finished release.</p>
+      </header>
+      <div class="platform-grid">
+        <article class="platform">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none"><rect x="5" y="7" width="38" height="27" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M18 41h12m-6-7v7M5 29h38M21 13l-6 7 6 6m6-13 6 7-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>macOS</h3><p data-i18n="macInfo">Apple silicon + Intel<br>Universal · ZIP</p>
+        </article>
+        <article class="platform">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none"><rect x="5" y="7" width="38" height="27" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M18 41h12m-6-7v7M5 29h38M15 15h8v6h-8zm10 0h8v6h-8zm-10 8h8v4h-8zm10 0h8v4h-8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          <h3>Windows</h3><p data-i18n="winInfo">x86_64 · ZIP</p>
+        </article>
+        <article class="platform">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none"><rect x="5" y="7" width="38" height="27" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M18 41h12m-6-7v7M5 29h38m10-15 7 6-7 6m10 0h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Linux</h3><p data-i18n="linuxInfo">x86_64 · TAR.GZ</p>
+        </article>
+      </div>
+      <div class="build-callout">
+        <div><h3 data-i18n="buildCtaTitle">Enter the workshop</h3><p data-i18n="buildCtaText">Developer builds are available through GitHub Actions. Sign in to GitHub to download an artifact. Builds expire after 3 days; choose a recent successful run. No public release date has been announced.</p></div>
+        <div class="build-links">
+          <a class="button button-primary" href="https://github.com/webobscure/Purritual-Godot/actions" rel="noopener noreferrer"><span data-i18n="githubBuilds">GitHub Actions</span><span aria-hidden="true" class="button-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M6 3h7v7"/></svg></span></a>
+          <a class="text-link" href="https://github.com/webobscure/Purritual-Godot" rel="noopener noreferrer"><span data-i18n="githubRepo">Game repository</span> <span aria-hidden="true" class="button-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M6 3h7v7"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <a class="brand" href="#top" aria-label="PURRITUAL"><img src="./assets/mark.svg" width="40" height="40" alt=""><span>PURRITUAL</span></a>
+      <p data-i18n="footerLine">An independent game in development. Made with Godot.</p>
+      <a class="text-link" href="#top"><span data-i18n="backTop">Back to the moon</span> ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
